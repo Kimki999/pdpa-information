@@ -25,8 +25,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="th" className={`${notoTh.variable} ${roboto.variable}`}>
-      {/* ใส่ className "font-noto-th" ที่นี่เพื่อให้มีผลทั้งระบบ */}
-      <body className="font-noto-th">
+      <body className="font-sans antialiased"> 
+        {/* ใช้ font-sans แทน font-noto-th เพื่อให้มันดึง fallback (Roboto) มาใช้ด้วย */}
         {children}
       </body>
     </html>
