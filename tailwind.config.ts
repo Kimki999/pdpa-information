@@ -11,7 +11,8 @@ const config: Config = {
         "background-dark": "#101622",
       },
       fontFamily: {
-        display: ["Inter", "sans-serif"],
+        'noto-th': ['var(--font-noto-th)'],
+        'roboto': ['var(--font-roboto)'],
       },
     },
   },
